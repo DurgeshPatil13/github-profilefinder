@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+    <div class="overlay hidden"></div>
+<div class="loader hidden"></div>
+
+<div class="container">
+
+    <div class="search-box">
+        <input class="inputbox" type="text" placeholder="Search GitHub Username">
+        <button class="search">Search</button>
+    </div>
+
+    <div class="profile-card">
+
+        <div class="profile-top">
+            <img 
+                src="https://avatars.githubusercontent.com/u/9919?v=4"
+                alt="avatar"
+                class="avatar"
+            >
+
+            <div class="profile-info">
+                <h2 class="nameheading">GitHub</h2>
+                <p class="username">@github</p>
+                <p class="bio">
+                    How people build software. Official GitHub account.
+                </p>
+            </div>
+        </div>
+
+        <div class="stats">
+            <div class="stat-box">
+                <h3 class="repos">500+</h3>
+                <p>Repos</p>
+            </div>
+
+            <div class="stat-box">
+                <h3 class="followers">1.2M</h3>
+                <p>Followers</p>
+            </div>
+
+            <div class="stat-box">
+                <h3 class="following">0</h3>
+                <p>Following</p>
+            </div>
+        </div>
+
+        <div class="bottom-info">
+            <p class="location">📍 San Francisco, USA</p>
+
+            <a class="link" href="#">Visit Profile</a>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

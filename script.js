@@ -20,6 +20,7 @@ function getspinner() {
 searchbtn.addEventListener("click",async function getinfo() {
 const inputdata=input.value;
 if (inputdata === "") return;
+getspinner();
 const response = await fetch(`https://api.github.com/users/${inputdata}`);
 console.log(response);
 getspinner();
